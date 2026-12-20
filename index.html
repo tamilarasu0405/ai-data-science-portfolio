@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Tamilarasu A — AI and Data Science student portfolio">
+<title>Tamilarasu A | AI &amp; Data Science</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#131f32;--line:#293b53;--text:#edf4ff;--muted:#a8bbd1;--accent:#64e4c1;--blue:#8bbaff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#18334b 0%,transparent 42%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.wrap{max-width:1080px;margin:auto;padding:0 24px}header{border-bottom:1px solid var(--line)}nav{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:18px 0}nav strong{font-size:20px;letter-spacing:.04em}nav div{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--muted)}main{padding-bottom:40px}.hero{padding:76px 0 52px;max-width:780px}.eyebrow{font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);font-weight:700}h1{font-size:clamp(42px,8vw,76px);line-height:1.06;letter-spacing:-.055em;margin:16px 0}h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.035em;margin:0 0 12px}h3{margin:0 0 8px;font-size:22px}p{margin:0 0 16px}.lead{font-size:21px;color:var(--muted);max-width:680px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn,button{display:inline-block;background:var(--accent);color:#09201c;padding:10px 18px;border:0;border-radius:9px;font:inherit;font-weight:700;cursor:pointer}.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}section{padding:34px 0;border-top:1px solid var(--line);scroll-margin-top:15px}.muted{color:var(--muted)}.tags{display:flex;gap:8px;flex-wrap:wrap}.tag{border:1px solid var(--line);background:var(--panel);border-radius:30px;padding:5px 13px;color:var(--muted);font-size:14px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(285px,100%),1fr));gap:16px;margin-top:18px}.card,.demo{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}.card p{color:var(--muted)}.card a{font-weight:650}.demo{margin-top:16px;max-width:760px}label{display:block;font-weight:650;margin-bottom:8px}textarea{width:100%;min-height:104px;resize:vertical;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:12px;font:inherit}.demo button{margin-top:12px}.result{margin-top:14px;color:var(--accent);font-weight:650;min-height:26px}small{color:var(--muted)}footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:14px}@media(max-width:540px){.hero{padding:42px 0 30px}nav div{gap:12px}.card,.demo{padding:18px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Main navigation"><strong>TA / Portfolio</strong><div><a href="#about">About</a><a href="#projects">Projects</a><a href="#demo">AI demo</a><a href="#connect">Connect</a></div></nav></header>
+<main class="wrap">
+<div class="hero"><div class="eyebrow">AI &amp; Data Science student</div><h1>Tamilarasu A</h1><p class="lead">Exploring machine learning, data analysis and computer vision through practical projects.</p><div class="actions"><a class="btn" href="#projects">Explore projects</a><a class="btn secondary" href="https://github.com/tamilarasu0405">GitHub profile</a></div></div>
+<section id="about"><h2>About me</h2><p class="muted">I'm a B.Tech Artificial Intelligence and Data Science student interested in building practical data projects and learning how models work.</p><div class="tags" aria-label="Tools used in projects"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">OpenCV</span><span class="tag">scikit-learn</span><span class="tag">Matplotlib</span><span class="tag">Google Colab</span></div></section>
+<section id="projects"><h2>Featured projects</h2><p class="muted">Selected work in data science and image processing.</p><div class="cards">
+<article class="card"><div class="eyebrow">Machine learning</div><h3>EBPL Project</h3><p>Phase-wise data science work including an example random forest workflow for accident severity classification.</p><div class="tags"><span class="tag">pandas</span><span class="tag">scikit-learn</span></div><p style="margin-top:16px"><a href="https://github.com/tamilarasu0405/EBPL-PROJECT">View repository →</a></p></article>
+<article class="card"><div class="eyebrow">Computer vision</div><h3>Color Detection</h3><p>Identify the nearest named color at selected image coordinates and export the RGB observations to CSV.</p><div class="tags"><span class="tag">OpenCV</span><span class="tag">Python</span></div><p style="margin-top:16px"><a href="https://github.com/tamilarasu0405/Color-detection">View repository →</a></p></article>
+</div></section>
+<section id="demo"><h2>Interactive sentiment classifier</h2><p class="muted">A small Naive Bayes text classification demo trained on hand-written examples. Runs entirely in your browser.</p><div class="demo"><label for="review">Enter a short review</label><textarea id="review" maxlength="2000" placeholder="Example: The product was excellent and easy to use."></textarea><button id="classify" type="button">Classify sentiment</button><div class="result" id="result" role="status" aria-live="polite"></div><small>Educational demo with a tiny training set. Predictions can be inaccurate, especially for sarcasm or unfamiliar words.</small></div></section>
+<section id="connect"><h2>Connect</h2><p class="muted">Explore my projects and follow my work on GitHub.</p><a class="btn secondary" href="https://github.com/tamilarasu0405">GitHub · @tamilarasu0405</a></section>
+</main><footer><div class="wrap">Tamilarasu A · AI &amp; Data Science portfolio</div></footer>
+<script>
+// Multinomial Naive Bayes with Laplace smoothing.
+const training=[
+['positive','excellent product easy to use'],['positive','great quality and fast delivery'],['positive','very helpful friendly service'],['positive','wonderful experience highly recommend'],['positive','love this useful application'],['positive','works perfectly and looks great'],
+['negative','terrible product difficult to use'],['negative','poor quality and slow delivery'],['negative','very unhelpful rude service'],['negative','awful experience waste of money'],['negative','hate this broken application'],['negative','does not work and looks bad']
+];
+const tokens=s=>s.toLowerCase().match(/[a-z]+/g)||[];
+const vocab=new Set(training.flatMap(([,s])=>tokens(s)));
+const model={positive:{docs:0,total:0,counts:new Map()},negative:{docs:0,total:0,counts:new Map()}};
+for(const [label,s] of training){const m=model[label];m.docs++;for(const t of tokens(s)){m.total++;m.counts.set(t,(m.counts.get(t)||0)+1)}}
+function predict(s){const words=tokens(s).filter(t=>vocab.has(t));if(!words.length)return null;const scores={};for(const label of ['positive','negative']){const m=model[label];let score=Math.log(m.docs/training.length);for(const t of words)score+=Math.log(((m.counts.get(t)||0)+1)/(m.total+vocab.size));scores[label]=score}return scores.positive===scores.negative?'mixed':scores.positive>scores.negative?'positive':'negative'}
+document.getElementById('classify').addEventListener('click',()=>{const input=document.getElementById('review').value.trim();const out=document.getElementById('result');if(!input){out.textContent='Enter a review first.';return}const p=predict(input);out.textContent=p?'Predicted sentiment: '+p:'No known training words found. Try a different review.'});
+</script>
+</body>
+</html>
